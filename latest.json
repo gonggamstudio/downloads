@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "updated": "2026-11-03",
+  "updated": "2026-12-09",
   "apps": {
     "gonggamplayer": {
       "name": "공감플레이어",
       "desc": "영상·음악 재생",
-      "version": "1.0.4",
-      "released": "2026-11-03",
-      "notes": "https://github.com/gonggamstudio/downloads/releases/tag/player-v1.0.4",
+      "version": "1.0.5",
+      "released": "2026-12-09",
+      "notes": "https://github.com/gonggamstudio/downloads/releases/tag/player-v1.0.5",
       "windows": {
-        "version": "1.0.4",
-        "released": "2026-11-03",
-        "notes": "https://github.com/gonggamstudio/downloads/releases/tag/player-v1.0.4",
-        "url": "https://github.com/gonggamstudio/downloads/releases/download/player-v1.0.4/GonggamPlayer-Setup-1.0.4.exe",
-        "sha256": "1fef2b4d40d3d7986d339d9cea302b93d6478a6972b8840e6cc3f0ebaf5af50c",
-        "size": 25639391
+        "version": "1.0.5",
+        "released": "2026-12-09",
+        "notes": "https://github.com/gonggamstudio/downloads/releases/tag/player-v1.0.5",
+        "url": "https://github.com/gonggamstudio/downloads/releases/download/player-v1.0.5/GonggamPlayer-Setup-1.0.5.exe",
+        "sha256": "9ec16e20ddf027360977f3cd4c487aa5492749f838544d1f9695e9b91bcf561b",
+        "size": 25294981
       },
       "mac": {
         "version": "1.0.1",
